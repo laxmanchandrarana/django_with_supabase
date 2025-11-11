@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=django_with_supabase
+POSTGRES_USER=bNueqdbvKirQecpbHyjVaBorDcpNNkYy
+POSTGRES_PASSWORD=JLL3vi48UmUpha9PF8k6OP7X3LfXYjigdF6rTlMI8k8sT38CTeNUeGFrlfNzBdcZ
